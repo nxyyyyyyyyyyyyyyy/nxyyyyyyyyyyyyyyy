@@ -89,6 +89,8 @@ Im **Spectraly**, a self-driven developer who treats code as a creative medium. 
   </tr>
 </table>
 
+Tidying up
+
 ---
 
 ## CONNECT WITH ME
