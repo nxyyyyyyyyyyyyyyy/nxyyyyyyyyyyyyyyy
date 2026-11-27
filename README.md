@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="Spectraly — Beyond limits. Beyond code." width="100%" />
+<img src=".banner.png" alt="Spectraly — Beyond limits. Beyond code." width="100%" />
 
 <br />
 
